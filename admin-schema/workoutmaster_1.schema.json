@@ -1,0 +1,17 @@
+{
+  "template": "workoutmaster_1",
+  "editableGroups": {
+    "content": {
+      "type": "text"
+    },
+    "images": {
+      "type": "image"
+    },
+    "links": {
+      "type": "link"
+    },
+    "misc": {
+      "type": "any"
+    }
+  }
+}

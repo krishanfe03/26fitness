@@ -1,0 +1,2419 @@
+{# Auto-generated from C:\RightShiftSolutions\Malfit - Fitness and Gym HTML Template\main\malfit\dist\home-two.html
+   Template name: malfit
+   Page: home-two
+   Assets are served from /templates/malfit/...
+
+   Suggested Express routes:
+     - GET /malfit/home-two
+       Renders: views/templates/malfit/home-two.njk
+
+   In server.js you might use e.g.:
+
+     app.get('/:templateName', (req, res) => {
+       const templateName = req.params.templateName.toLowerCase();
+       const tplRel = 'templates/' + templateName + '/index.njk';
+       const data = loadTemplateData(templateName);
+       res.render(tplRel, { data, templateName });
+     });
+
+     app.get('/:templateName/:pageName', (req, res) => {
+       const templateName = req.params.templateName.toLowerCase();
+       const pageName = req.params.pageName.toLowerCase(); // e.g. "services"
+       const tplRel = 'templates/' + templateName + '/' + pageName + '.njk';
+       const data = loadTemplateData(templateName);
+       res.render(tplRel, { data, templateName });
+     });
+
+   You can now use Nunjucks variables like {{ data.hero.title }} inside this template.
+#}
+<!DOCTYPE html>
+<html dir="ltr" lang="en" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Malfit - Fitness and Gym HTML Template" />
+    <meta
+      name="keywords"
+      content="gym, fitness, html, tailwindcss, design, creative, clean, modern" />
+    <meta name="author" content="ThemesWolf" />
+    <link
+      rel="shortcut icon"
+      href="/templates/malfit/assets/images/logo.png"
+      type="image/x-icon" />
+    <title>Malfit - Fitness and Gym HTML Template</title>
+       <link href="/templates/malfit/assets/css/jquery-ui-min.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/aos.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/magnific-popup.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/nice-select.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/odometer-min.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/select2.min.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/swiper.min.css" rel="stylesheet">
+    <link href="/templates/malfit/assets/css/style.css" rel="stylesheet"></head>
+
+  <body>
+    <!-- <========= Preloader start============> -->
+    <div id="preloader" class="pre-item flex items-center justify-center">
+      <div class="textWrapper">
+        <p class="text display-4 font-Oswald uppercase">Loading...</p>
+        <div class="invertbox"></div>
+      </div>
+    </div>
+    <!-- <========= Preloader ends ============> -->
+    <!-- <========= Header section start ============> -->
+<header class="header sm:py-2 md:py-4 !mt-[-3px] sticky-top " id="header">
+    
+<div class="w-100 bg-dark py-2 border-bottom border-secondary d-none d-md-block" style="display: block;">
+    
+    <div class="container" style="display: flex !important; justify-content: space-between !important; align-items: center !important;">
+        
+        <div class="contact-group" style="display: flex !important; align-items: center !important;">
+            
+            <span class="text-white small fw-bold d-flex align-items-center me-4" style="margin-right: 20px; display: flex !important; align-items: center !important;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-telephone-fill text-danger me-2" style="margin-right: 8px;" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                </svg>
+                <span class="text-nowrap">+91 96679 71209</span>
+            </span>
+
+            <span class="text-white small fw-bold d-flex align-items-center me-4" style="margin-right: 20px; display: flex !important; align-items: center !important;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-envelope-fill text-danger me-2" style="margin-right: 8px;" viewBox="0 0 16 16">
+                    <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/>
+                </svg>
+                <span class="text-nowrap">rkfitnessdwarka@gmail.com</span>
+            </span>
+
+            <span class="text-white small fw-bold d-flex align-items-center" style="display: flex !important; align-items: center !important;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-clock-fill text-danger me-2" style="margin-right: 8px;" viewBox="0 0 16 16">
+                    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                </svg>
+                <span class="text-nowrap">Mon-Sun: 5.00 AM - 11.00 PM</span>
+            </span>
+        </div>
+
+        <div class="social-group" style="display: flex !important; align-items: center !important; gap: 15px;">
+             <a href="#" class="text-white text-decoration-none" style="display: flex;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+                </svg>
+            </a>
+            <a href="#" class="text-white text-decoration-none ml-3" style="margin-left: 15px; display: flex;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.486-.276a2.478 2.478 0 0 1-.919-.598 2.48 2.48 0 0 1-.599-.92c-.11-.281-.24-.704-.276-1.485-.038-.843-.047-1.096-.047-3.232 0-2.136.009-2.388.047-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                </svg>
+            </a>
+             <a href="#" class="text-white text-decoration-none ml-3" style="margin-left: 15px; display: flex;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
+                  <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.007 2.007 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31.4 31.4 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.007 2.007 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A99.788 99.788 0 0 1 7.858 2h.193zM6.4 5.209v4.818l4.157-2.408L6.4 5.209z"/>
+                </svg>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+    <nav class="navbar container">
+        <div class="navbar-left">
+          <a
+  href="/malfit"
+  class="brand fs-4 font-Oswald text-nt10 flex items-center gap-1"
+  style="font-size: 22px;"> <i class="ph-duotone ph-barbell fs-3 bg-primary text-nt30 p-3 sm:p-4 rounded-full duration-500 -rotate-[25deg] block"></i> 
+  26 FITNESS CLUB
+</a>
+          <div class="burger" id="burger">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </div>
+        </div>
+        <div class="navbar-center">
+          <span class="overlay"></span>
+          <div class="menu" id="menu">
+            <div class="menu-header">
+              <span class="menu-arrow"><i class="ph ph-caret-left"></i></span>
+              <span class="menu-title"></span>
+            </div>
+            <ul class="menu-inner">
+              <li class="menu-item menu-dropdown">
+                <span class="menu-link"
+                  >Home<i class="ph ph-caret-right"></i
+                ></span>
+                <div class="submenu megamenu megamenu-column-4">
+
+                  <div class="submenu-inner">
+                    <a href="/malfit/home-two" class="submenu-link">
+                      <img
+                        src="/templates/malfit/assets/images/hometwo.png"
+                        class="submenu-image"
+                        alt="Product" />
+                      <span class="submenu-title">Home Two</span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li class="menu-item">
+                <a href="#abtsection" class="menu-link">About</a>
+              </li>
+              <li class="menu-item">
+                <a href="#service" class="menu-link">Services</a>
+              </li>
+              <li class="menu-item menu-dropdown">
+                <a href="#clss" class="menu-link">Classes</a>
+              </li>
+              <li class="menu-item menu-dropdown">
+                <a href="#plan" class="menu-link">Plans</a>
+              </li>
+              <li class="menu-item menu-dropdown">
+                <a href="#Trainer" class="menu-link" >Trainer</a>
+              </li>
+              <li class="menu-item menu-dropdown">
+                <a href="#more" class="menu-link" >More</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="navbar-right">
+          <div>
+            <a
+              href="/malfit/contact"
+              class="btnextra font-normal btn-13 py-2 md:py-3 px-4 sm:px-6 lg:px-8 max-sm:mr-2 !text-nt30"
+              >JOIN NOW</a
+            >
+          </div>
+        </div>
+      </nav>
+</header>
+    <!-- <========= Header section ends ============> -->
+
+    <!-- <========= Hero section start ============> -->
+    <section class="pt-10 sm:pt-8 md:pt-10 bg-[#101010] max-sm:relative"
+    style="margin-top: 110px;"
+    >
+      <div class="container relative">
+        <div class="grid grid-cols-12 gap-6 sm:items-center">
+          <div class="col-span-12">
+            <div
+              class="pt-10 md:pt-[68px] xl:pt-[86px] pb-2 sm:pb-[60px] lg:pb-[150px] text-center">
+              <div class="pb-24 sm:pb-24 xl:pb-40 2xl:pb-52 text-center">
+                <h1 class="font-Oswald mb-3 md:mb-4 text-center">
+                  
+                </h1>
+              </div>
+              <div
+                class="flex items-start sm:items-center max-sm:flex-col sm:justify-between">
+                <div
+                  class="flex max-md:flex-col items-start sm:items-center gap-3 sm:gap-4 md:gap-8 z-10 max-sm:mb-6 zoomin">
+                  <a
+                    href="/malfit/contact"
+                    class="btnextra z-10 font-medium btn-13 py-2 md:py-3 px-3 sm:px-6 lg:px-8 ml-4 !text-nt30 max-sm:text-[12px]"
+                    >JOIN NOW</a
+                  >
+                  <a
+                    href="javascript:void(0)"
+                    class="border border-nt20 hover:border-primary uppercase text-nt10 py-2 md:py-3 px-4 sm:px-6 md:px-8 rounded-full hover:bg-primary hover:text-nt30 font-medium duration-500 max-sm:text-[12px]"
+                    >START YOUR FREE TRAIL</a
+                  >
+                </div>
+                <div class="max-sm:pb-[36px] max-sm:text-start zoomin">
+                  <span class="lg:text-[18px] text-nt20 font-normal"
+                    >Happy Family</span
+                  >
+                  <div class="mb-3 lg:mb-4 max-sm:text-start">
+                    <h2 class="font-Oswald text-primary">10000+</h2>
+                  </div>
+                  <div class="flex items-center cursor-pointer">
+                    <img src="/templates/malfit/assets/images/small1.png" alt="Image" />
+                    <img
+                      class="-ml-3"
+                      src="/templates/malfit/assets/images/small2.png"
+                      alt="Image" />
+                    <img
+                      class="-ml-3"
+                      src="/templates/malfit/assets/images/small3.png"
+                      alt="Image" />
+                    <img
+                      class="-ml-3"
+                      src="/templates/malfit/assets/images/small4.png"
+                      alt="Image" />
+                    <img
+                      class="-ml-3"
+                      src="/templates/malfit/assets/images/small5.png"
+                      alt="Image" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div  class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-sm:hidden">
+      <video 
+       src="/templates/malfit/assets/images/26herovideo.mp4"
+       style="height: 650px; width: 100%; object-fit: cover; "
+       autoplay 
+       muted 
+       loop 
+       playsinline>
+      </video> </div>
+      </div>
+    </section>
+    <!-- <========= Hero section ends ============> -->
+   
+    <!-- <========= ABOUT US Starts ============> -->
+    <section id="abtsection" class="py-12 md:py-16 lg:py-20 bg-[#101010]">
+      <div class="container">
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 md:col-span-6">
+            <div>
+              <span
+                class="lg:text-lg text-nt20 font-semibold mb-3 lg:mb-4 zoomin"
+                >ABOUT US</span
+              >
+              <h1
+                class="uppercase text-primary font-Oswald mb-8 md:mb-10 lg:mb-[60px]"
+                data-aos="fade-left"
+                data-aos-duration="1400">
+                 Best Premium Gym In Mansarovar
+              </h1>
+              <h3
+                class="text-nt10 uppercase mb-4 lg:mb-6 font-semibold"
+                data-aos="fade-left"
+                data-aos-duration="1600">
+                Transform Your Fitness Journey
+              </h3>
+              <p
+                class="text-nt20 mb-10"
+                data-aos="fade-left"
+                data-aos-duration="1700">
+                We provide state-of-the-art equipment, certified trainers, and a
+                welcoming environment designed to help you achieve your fitness
+                goals. Whether you're looking to build strength, improve
+                endurance, or maintain a healthy lifestyle, our personalized
+                workout plans and 24/7 access give you the flexibility and
+                support you need to succeed.
+              </p>
+              <div class="mb-10 sm:mb-14 lg:mb-20">
+                <div
+                  class="flex items-center gap-4 lg:gap-6 mb-5 sm:mb-6 lg:mb-8"
+                  data-aos="fade-left"
+                  data-aos-duration="1400">
+                  <div>
+                    <i
+                      class="ph-duotone ph-barbell fs-one bg-primary text-nt30 p-3 sm:p-4 rounded-full duration-500 -rotate-[25deg] block"></i>
+                  </div>
+                  <div>
+                    <span
+                      class="font-bold lg:text-[18px] text-nt10 mb-2 lg:mb-3"
+                      >Certified trainers</span
+                    >
+                    <p class="text-nt20">
+                      Expert trainers helping you reach your
+                      <br class="lg:block hidden" />
+                      fitness goals.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-4 lg:gap-6 mb-5 sm:mb-6 lg:mb-8"
+                  data-aos="fade-left"
+                  data-aos-duration="1600">
+                  <div>
+                    <i
+                      class="ph ph-scroll fs-one bg-primary text-nt30 p-3 sm:p-4 rounded-full duration-500"></i>
+                  </div>
+                  <div>
+                    <span
+                      class="font-bold lg:text-[18px] text-nt10 mb-2 lg:mb-3"
+                      >Personalized workout plans</span
+                    >
+                    <p class="text-nt20">
+                      Trainers crafting personalized workout plans for
+                      <br class="lg:block hidden" />
+                      your fitness success.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-4 lg:gap-6 mb-5 sm:mb-6 lg:mb-8"
+                  data-aos="fade-left"
+                  data-aos-duration="1800">
+                  <div>
+                    <i
+                      class="ph ph-calendar-heart fs-one bg-primary text-nt30 p-3 sm:p-4 rounded-full duration-500"></i>
+                  </div>
+                  <div>
+                    <span
+                      class="font-bold lg:text-[18px] text-nt10 mb-2 lg:mb-3"
+                      >24/7 access</span
+                    >
+                    <p class="text-nt20">
+                      Personalized workout plans and 24/7 trainer access
+                      <br class="lg:block hidden" />
+                      for your fitness journey.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center gap-4 lg:gap-6"
+                  data-aos="fade-left"
+                  data-aos-duration="1900">
+                  <div>
+                    <i
+                      class="ph ph-gear-fine fs-one bg-primary text-nt30 p-3 sm:p-4 rounded-full duration-500"></i>
+                  </div>
+                  <div>
+                    <span
+                      class="font-bold lg:text-[18px] text-nt10 mb-2 lg:mb-3"
+                      >State-of-the-Art Equipment</span
+                    >
+                    <p class="text-nt20">
+                      State-of-the-art equipment is the latest and most
+                      <br class="lg:block hidden" />
+                      advanced technology.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="text-center">
+                <a
+                  href="/malfit/contact"
+                  class="btnextra uppercase z-10 font-semibold btn-13 py-2 md:py-3 px-4 sm:px-6 lg:px-8 ml-4 !text-nt30 zoomin"
+                  >Join Us Today</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-6 lg:col-span-5 lg:col-start-8">
+            <div class="max-md:mt-10">
+              <div class="mb-4 md:mb-6">
+                <video 
+                style="height:480px; width: 100%; object-fit: cover;"
+                src="/templates/malfit/assets/images/testivideo.mp4"
+                autoplay
+                muted 
+                loop 
+                playsinline>
+                </video>
+              </div>
+              <div class="relative">
+                <img
+                  class="zoomin"
+                  style="height: 340px; width: 100%; object-fit: cover; "
+                  src="/templates/malfit/assets/images26fitness/26grpimg.jpeg"
+                  alt="About image" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= ABOUT US Ends ============> -->
+
+
+     <!-- <========= WHAT WE OFFER starts ============> -->
+    <section id="service" class="py-12 md:py-16 lg:py-20">
+      <div class="container">
+        <div class="mb-10 lg:mb-[60px]">
+          <span
+            class="lg:text-[18px] text-primary font-semibold mb-3 lg:mb-4 zoomin"
+            >WHAT WE OFFER</span
+          >
+          <h1
+            class="font-Oswald uppercase text-nt10"
+            data-aos="fade-left"
+            data-aos-duration="1600">
+            Helping you relax, renew, <br class="hidden 2xl:block" />
+            and rejuvenate.
+          </h1>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="solution_cards_box group duration-500"
+              data-aos="fade-up"
+              data-aos-duration="1200">
+              <div class="solution_card py-12 px-6">
+                <div class="hover_color_bubble"></div>
+                <div class="text-center mb-7">
+                  <i
+                    class="ph ph-person-simple-tai-chi fs-one bg-primary group-hover:bg-nt30 p-5 rounded-full duration-500"></i>
+                </div>
+                <div class="text-center mb-3">
+                  <h4 class="text-nt10 group-hover:text-nt30">
+                    Personal Training
+                  </h4>
+                </div>
+                <div class="text-center">
+                  <p class="lg:text-base text-nt20 group-hover:text-nt30">
+                    Customized fitness plans tailored to your goals.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="solution_cards_box group duration-500"
+              data-aos="fade-up"
+              data-aos-duration="1400">
+              <div class="solution_card py-12 px-6">
+                <div class="hover_color_bubble"></div>
+                <div class="text-center mb-7">
+                  <i
+                    class="ph ph-barbell fs-one bg-primary group-hover:bg-nt30 p-5 rounded-full duration-500"></i>
+                </div>
+                <div class="text-center mb-3">
+                  <h4 class="text-nt10 group-hover:text-nt30">
+                    Yoga Training
+                  </h4>
+                </div>
+                <div class="text-center">
+                  <p class="lg:text-base text-nt20 group-hover:text-nt30">
+                    Build strength, muscle, and endurance efficiently.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="solution_cards_box group duration-500"
+              data-aos="fade-up"
+              data-aos-duration="1600">
+              <div class="solution_card py-12 px-6">
+                <div class="hover_color_bubble"></div>
+                <div class="text-center mb-7">
+                  <i
+                    class="ph ph-person-simple-run fs-one bg-primary group-hover:bg-nt30 p-5 rounded-full duration-500"></i>
+                </div>
+                <div class="text-center mb-3">
+                  <h4 class="text-nt10 group-hover:text-nt30">
+                    Cardio Workouts
+                  </h4>
+                </div>
+                <div class="text-center">
+                  <p class="lg:text-base text-nt20 group-hover:text-nt30">
+                    Boost your energy with dynamic cardio exercises.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="solution_cards_box group duration-500"
+              data-aos="fade-up"
+              data-aos-duration="1800">
+              <div class="solution_card py-12 px-6">
+                <div class="hover_color_bubble"></div>
+                <div class="text-center mb-7">
+                  <i
+                    class="ph ph-bowl-food fs-one bg-primary group-hover:bg-nt30 p-5 rounded-full duration-500"></i>
+                </div>
+                <div class="text-center mb-3">
+                  <h4 class="text-nt10 group-hover:text-nt30">
+                    Nutrition Counsel
+                  </h4>
+                </div>
+                <div class="text-center">
+                  <p class="lg:text-base text-nt20 group-hover:text-nt30">
+                    Get expert dietary advice for a healthy lifestyle.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= WHAT WE OFFER ends ============> -->
+    
+    <!-- <========= Pricing Section Starts ============> -->
+    <section class="py-12 md:py-16 lg:py-20">
+      <div class="container">
+        <div class="text-center mb-10 lg:mb-[60px]">
+          <h1 class="font-Oswald uppercase text-nt10 mb-4 zoomin">
+            Achieve Your Fitness <br class="hidden sm:block" />
+            Goals Today
+          </h1>
+          <p class="text-nt20 lg:text-lg zoomin">
+            Choose the membership that fits your goals
+            <br class="hidden sm:block" />
+            and start your fitness journey today
+          </p>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 md:col-span-6 lg:col-span-4">
+            <div
+              class="bg-secondary1 py-6 md:py-8 lg:py-10 xl:py-12 px-4 lg:px-6 xl:px-9 rounded-xl"
+              data-aos="fade-up-left"
+              data-aos-duration="600">
+              <h4 class="text-nt30 mb-3 md:mb-4 font-Oswald">Basic Plan</h4>
+              <div class="flex items-end gap-2 mb-3 md:mb-4">
+                <span class="fs-one text-nt30">$29</span>
+                <span class="font-medium text-nt40 mb-2">Per month</span>
+              </div>
+              <p class="text-nt40 lg:text-lg mb-4 lg:mb-6">
+                Access to gym during off-peak hours
+              </p>
+              <button
+                class="p-3 w-full bg-primary text-nt30 rounded-lg font-medium mb-6 md:mb-7 lg:mb-9">
+                Get Started
+              </button>
+              <span class="w-full h-[1px] bg-nt30 mb-4 lg:mb-6"></span>
+              <h4 class="md:text-lg text-nt30 font-medium mb-4 lg:mb-6">
+                Features
+              </h4>
+              <ul>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">Standard equipment access</span>
+                </li>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">5 group classes/month</span>
+                </li>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-x-square text-nt30"></i></span
+                  ><span class="text-nt30">Access to locker rooms</span>
+                </li>
+                <li class="flex items-start gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-x-square text-nt30"></i></span
+                  ><span class="text-nt30"
+                    >Gym access during working hours</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-6 lg:col-span-4">
+            <div
+              class="bg-secondary1 py-6 md:py-8 lg:py-10 xl:py-12 px-4 lg:px-6 xl:px-9 rounded-xl"
+              data-aos="fade-up-left"
+              data-aos-duration="600"
+              data-aos-delay="350">
+              <div
+                class="mb-3 md:mb-4 flex items-center justify-between gap-2 flex-wrap">
+                <h4 class="text-nt30 font-Oswald">Standard Plan</h4>
+                <span
+                  class="uppercase px-5 py-3 bg-primary rounded-full font-semibold text-nt30"
+                  >Most Popular</span
+                >
+              </div>
+              <div class="flex items-end gap-2 mb-3 md:mb-4">
+                <span class="fs-one text-nt30">$69</span>
+                <span class="font-medium text-nt40 mb-2">Per month</span>
+              </div>
+              <p class="text-nt40 lg:text-lg mb-4 lg:mb-6">
+                Everything in Basic, plus more
+              </p>
+              <button
+                class="p-3 w-full bg-primary text-nt30 rounded-lg font-medium mb-6 md:mb-7 lg:mb-9">
+                Get Started
+              </button>
+              <span class="w-full h-[1px] bg-nt30 mb-4 lg:mb-6"></span>
+              <h4 class="md:text-lg text-nt30 font-medium mb-4 lg:mb-6">
+                Features
+              </h4>
+              <ul>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">Standard equipment access</span>
+                </li>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">5 group classes/month</span>
+                </li>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">Access to locker rooms</span>
+                </li>
+                <li class="flex items-start gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-x-square text-nt30"></i></span
+                  ><span class="text-nt30"
+                    >Gym access during working hours</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-6 lg:col-span-4">
+            <div
+              class="bg-secondary1 py-6 md:py-8 lg:py-10 xl:py-12 px-4 lg:px-6 xl:px-9 rounded-xl"
+              data-aos="fade-up-left"
+              data-aos-duration="700"
+              data-aos-delay="500">
+              <h4 class="text-nt30 mb-3 md:mb-4 font-Oswald">Premium Plan</h4>
+              <div class="flex items-end gap-2 mb-3 md:mb-4">
+                <span class="fs-one text-nt30">$99</span>
+                <span class="font-medium text-nt40 mb-2">Per month</span>
+              </div>
+              <p class="text-nt40 lg:text-lg mb-4 lg:mb-6">
+                The ultimate gym experience.
+              </p>
+              <button
+                class="p-3 w-full bg-primary text-nt30 rounded-lg font-medium mb-6 md:mb-7 lg:mb-9">
+                Get Started
+              </button>
+              <span class="w-full h-[1px] bg-nt30 mb-4 lg:mb-6"></span>
+              <h4 class="md:text-lg text-nt30 font-medium mb-4 lg:mb-6">
+                Features
+              </h4>
+              <ul>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">Standard equipment access</span>
+                </li>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">5 group classes/month</span>
+                </li>
+                <li class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30">Access to locker rooms</span>
+                </li>
+                <li class="flex items-start gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-check-square text-nt30"></i></span
+                  ><span class="text-nt30"
+                    >Gym access during working hours</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Pricing Section Ends ============> -->
+    <!-- <========= Lifestyle section Starts ============> -->
+    <section id="clss" class="py-12 md:py-16 lg:py-20 bg-[#101010]">
+      <div class="container">
+        <div class="mb-10">
+          <h1 class="uppercase text-primary font-Oswald mb-3 lg:mb-4 zoomin">
+            Classes That Fit Your Lifestyle
+          </h1>
+          <p class="text-nt20 zoomin">
+            Choose from a range of classes tailored to your
+            <br class="max-lg:hidden" />
+            schedule and fitness goals.
+          </p>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4 xl:col-span-3">
+            <div
+              class="relative overflow-hidden group"
+              data-aos="fade-up"
+              data-aos-duration="1000">
+              <img 
+               class="w-100" 
+               style="height: 420px; object-fit: cover;" 
+               src="/templates/malfit/assets/images26fitness/strength.png" 
+               alt="Lifestyle Image" />
+              <div
+                class="absolute bottom-0 left-0 angulestyle ps-4 pb-4 translate-y-full group-hover:translate-y-0 duration-500">
+                <h5 class="mb-3 text-nt10 font-Oswald font-normal">Strength</h5>
+                <p class="text-nt30 text-[14px]">
+                  Explore the benefits of <br />
+                  mindfulness and strengthness..
+                </p>
+                <div class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-clock text-nt10 text-base"></i
+                  ></span>
+                  <span class="fs-eight font-medium text-nt10"
+                    >Tues - Thurs:</span
+                  >
+                  <span class="fs-eight font-medium text-nt10"
+                    >9.00am-11.00am</span
+                  >
+                </div>
+                <a
+                  href="/malfit/class-details"
+                  class="btnextra uppercase z-10 font-normal max-lg:text-[14px] btn-13 py-2 md:py-3 px-4 sm:px-5 lg:px-6 ml-4 !text-nt40"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4 xl:col-span-3">
+            <div
+              class="relative overflow-hidden group"
+              data-aos="fade-up"
+              data-aos-duration="1200">
+              <img 
+               class="w-100" 
+               style="height: 420px; object-fit: cover;" 
+               src="/templates/malfit/assets/images26fitness/zumbacls.png" 
+               alt="Lifestyle Image" />
+              <div
+                class="absolute bottom-0 left-0 angulestyle ps-4 pb-4 translate-y-full group-hover:translate-y-0 duration-500">
+                <h5 class="mb-3 text-nt10 font-Oswald font-normal">Zumba</h5>
+                <p class="text-nt30 text-[14px]">
+                  Burn calories fast with this <br />
+                  high-energy workout...
+                </p>
+                <div class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-clock text-nt10 text-base"></i
+                  ></span>
+                  <span class="fs-eight font-medium text-nt10"
+                    >Tues - Thurs:</span
+                  >
+                  <span class="fs-eight font-medium text-nt10"
+                    >9.00am-11.00am</span
+                  >
+                </div>
+                <a
+                  href="/malfit/class-details"
+                  class="btnextra uppercase z-10 font-normal max-lg:text-[14px] btn-13 py-2 md:py-3 px-4 sm:px-5 lg:px-6 ml-4 !text-nt40"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4 xl:col-span-3">
+            <div
+              class="relative overflow-hidden group"
+              data-aos="fade-up"
+              data-aos-duration="1400">
+              <img 
+               class="w-100" 
+               style="height: 420px; object-fit: cover;" 
+               src="/templates/malfit/assets/images26fitness/crsfit.png" 
+               alt="Lifestyle Image" />
+              <div
+                class="absolute bottom-0 left-0 angulestyle ps-4 pb-4 translate-y-full group-hover:translate-y-0 duration-500">
+                <h5 class="mb-3 text-nt10 font-Oswald font-normal">CrossFit</h5>
+                <p class="text-nt30 text-[14px]">
+                  Test your limits with high- <br />
+                  intensity functional training...
+                </p>
+                <div class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-clock text-nt10 text-base"></i
+                  ></span>
+                  <span class="fs-eight font-medium text-nt10"
+                    >Tues - Thurs:</span
+                  >
+                  <span class="fs-eight font-medium text-nt10"
+                    >9.00am-11.00am</span
+                  >
+                </div>
+                <a
+                  href="/malfit/class-details"
+                  class="btnextra uppercase z-10 font-normal max-lg:text-[14px] btn-13 py-2 md:py-3 px-4 sm:px-5 lg:px-6 ml-4 !text-nt40"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-4 xl:col-span-3">
+            <div
+              class="relative overflow-hidden group"
+              data-aos="fade-up"
+              data-aos-duration="1600">
+              <img 
+               class="w-100" 
+               style="height: 420px; object-fit: cover;" 
+               src="/templates/malfit/assets/images26fitness/yogacls.jpg" 
+               alt="Lifestyle Image" />
+              <div
+                class="absolute bottom-0 left-0 angulestyle ps-4 pb-4 translate-y-full group-hover:translate-y-0 duration-500">
+                <h5 class="mb-3 text-nt10 font-Oswald font-normal">Yoga</h5>
+                <p class="text-nt30 text-[14px]">
+                  Improve your flexibility <br />
+                  and find inner peace...
+                </p>
+                <div class="flex items-center gap-1 mb-2 md:mb-3">
+                  <span class="d-center"
+                    ><i class="ph ph-clock text-nt10 text-base"></i
+                  ></span>
+                  <span class="fs-eight font-medium text-nt10"
+                    >Tues - Thurs:</span
+                  >
+                  <span class="fs-eight font-medium text-nt10"
+                    >9.00am-11.00am</span
+                  >
+                </div>
+                <a
+                  href="/malfit/class-details"
+                  class="btnextra uppercase z-10 font-normal max-lg:text-[14px] btn-13 py-2 md:py-3 px-4 sm:px-5 lg:px-6 ml-4 !text-nt40"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="text-center col-span-12 sm:mt-6 zoomin">
+            <a
+              href="/malfit/ourclass"
+              class="btnextra uppercase z-10 font-semibold btn-13 py-2 md:py-3 px-4 sm:px-6 lg:px-8 ml-4 !text-nt30 text-nowrap"
+              >More Lifestyle</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Lifestyle section Ends ============> -->
+    <!-- <========= Fitness Level Starts ============> -->
+    <section class="py-12 md:py-16 lg:py-20">
+      <div class="container">
+        <div class="text-center mb-8 sm:mb-10 lg:mb-[60px]">
+          <h1 class="text-nt10 font-Oswald mb-3 lg:mb-4 zoomin">
+            Know Your Fitness Level
+          </h1>
+          <p class="zoomin text-nt20">
+            Calculate your Body Mass Index (BMI) to track your health goals
+          </p>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 lg:col-span-6">
+            <div data-aos="fade-up-right" data-aos-duration="800">
+              <form>
+                <div class="flex items-center gap-4 lg:gap-6 mb-4 lg:mb-6">
+                  <input
+                    type="text"
+                    placeholder="Height / cm"
+                    class="w-full p-3 bg-secondary1 text-nt40 placeholder:text-nt30 rounded-none border-nt30" />
+                  <input
+                    type="text"
+                    placeholder="Weight / kg"
+                    class="w-full p-3 bg-secondary1 text-nt40 placeholder:text-nt30 rounded-none border-nt30" />
+                </div>
+                <div class="flex items-center gap-4 lg:gap-6 mb-4 lg:mb-6">
+                  <select
+                    class="outline-none w-full p-3 bg-secondary1 text-nt40 placeholder:text-nt30 rounded-none border-nt30 border focus:border-none">
+                    <option data-display="Select">Select Gender</option>
+                    <option value="1">Male</option>
+                    <option value="2">Female</option>
+                  </select>
+                  <input
+                    type="number"
+                    placeholder="Age"
+                    class="w-full p-3 bg-secondary1 text-nt40 placeholder:text-nt30 rounded-none border-nt30" />
+                </div>
+                <select
+                  class="outline-none w-full p-3 bg-secondary1 text-nt40 placeholder:text-nt30 rounded-none border-nt30 border focus:border-none mb-4 lg:mb-6">
+                  <option data-display="Select">
+                    Select an activity level:
+                  </option>
+                  <option value="1">Sedentary</option>
+                  <option value="2">Lightly Active</option>
+                  <option value="3">Moderately Active</option>
+                  <option value="4">Very Active</option>
+                  <option value="4">Super Active</option>
+                </select>
+                <button
+                  type="submit"
+                  class="btnextra uppercase z-10 !md:text-base font-semibold btn-13 py-2 md:py-3 px-4 sm:px-6 lg:px-8 ml-4 !text-nt30">
+                  Calculate BMI
+                </button>
+              </form>
+            </div>
+          </div>
+          <div class="col-span-12 lg:col-span-6">
+            <div data-aos="fade-up-left" data-aos-duration="800">
+              <table class="w-full mb-4 lg:mb-6">
+                <thead class="bg-nt20 border-nt20 !rounded-none">
+                  <tr>
+                    <th class="fs-five font-Oswald text-nt10 border-nt20">
+                      BMI
+                    </th>
+                    <th class="fs-five font-Oswald text-nt10 border-nt20">
+                      Weight Category
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      Under 18.5
+                    </td>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      Underweight
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      25 – 29.9
+                    </td>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      Normal weight
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      25 – 29.9
+                    </td>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      Overweight
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      30 – 34.9
+                    </td>
+                    <td class="fs-six text-nt10 font-Oswald border-nt20">
+                      Obese
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="flex items-center gap-1">
+                <span class="text-nt10 font-semibold">BMI:</span>
+                <span class="text-nt20">Body Mass Index</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Fitness Level Ends ============> -->
+    <!-- <========= Blogs section Ends ============> -->
+    <section class="py-12 md:py-16 lg:py-20">
+      <div class="container">
+        <div
+          class="grid grid-cols-12 items-center gap-4 sm:gap-6 mb-10 md:mb-12 lg:mb-[60px]">
+          <div class="col-span-12 sm:col-span-10 md:col-span-7 lg:col-span-5">
+            <div>
+              <h1 class="text-nt10 font-Oswald zoomin">
+                Fuel Your Passion, Transform Your Life.
+              </h1>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-7 md:col-span-8 lg:col-span-4">
+            <div>
+              <p class="text-nt20 lg:text-lg zoomin">
+                Step into a world of insights designed to push boundaries and
+                achieve your fitness dreams."
+              </p>
+            </div>
+          </div>
+          <div
+            class="col-span-12 sm:col-span-5 md:col-span-4 lg:col-span-3 xl:col-span-2 xl:col-start-11">
+            <div>
+              <a
+                href="/malfit/blogs"
+                class="btnextra z-10 !md:text-base font-semibold btn-13 py-2 md:py-3 px-4 sm:px-6 max-xl:ml-3 !text-nt30 text-nowrap zoomin"
+                >Explore All Blogs</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 lg:col-span-6">
+            <div class="relative" data-aos="fade-up" data-aos-duration="1400">
+              <video
+               class="rounded-lg"
+               style="height: 710px; width: 100%; object-fit: cover;"
+               src="/templates/malfit/assets/images/empfit.mp4"
+               autoplay
+               muted
+               loop
+              playsinline>
+              </video>
+
+              <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 lg:p-9">
+                <span
+                  class="py-2 px-4 bg-primary rounded-full text-nt40 inline-block fs-seven font-semibold mb-4 lg:mb-6 cursor-pointer"
+                  >Yoga Training</span
+                >
+                <a href="/malfit/blogs-details">
+                  <h2 class="font-Oswald mb-4 lg:mb-6 text-nt10">
+                    5 Workout Tips to Build Muscle Faster....
+                  </h2>
+                </a>
+                <div class="flex items-center gap-1">
+                  <span class="d-center"
+                    ><i class="ph ph-clock fs-five text-primary"></i
+                  ></span>
+                  <span class="text-nt10">December 12, 2024</span>
+                  <span class="d-center"
+                    ><i class="ph ph-chats-circle fs-five text-primary"></i
+                  ></span>
+                  <span class="text-nt10">0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 lg:col-span-6">
+            <div data-aos="fade-left" data-aos-duration="1200">
+              <div
+                class="flex items-start gap-4 md:gap-6 mb-8 md:mb-10 lg:mb-12"
+                data-aos="fade-left"
+                data-aos-duration="1000">
+                <div class="sm:shrink-0">
+                  <img 
+                   class="img-fluidrounded" 
+                   style="height: 130px; object-fit: cover;" 
+                   src="/templates/malfit/assets/images26fitness/food.jpg" 
+                   alt="Blog image" />
+                </div>
+                <div>
+                  <a href="/malfit/blogs-details">
+                    <h4 class="font-Oswald lg:mb-4 text-nt10">
+                      Healthy Eating: 7 High-Protein Recipes for Gym Lovers
+                    </h4>
+                  </a>
+                  <div class="flex items-center gap-1">
+                    <span class="d-center"
+                      ><i class="ph ph-clock fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">December 12, 2024</span>
+                    <span class="d-center"
+                      ><i class="ph ph-chats-circle fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">0</span>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex items-start gap-4 md:gap-6 mb-8 md:mb-10 lg:mb-12"
+                data-aos="fade-left"
+                data-aos-duration="1200">
+                <div class="sm:shrink-0">
+                  <img 
+                   class="img-fluidrounded" 
+                   style="height: 130px; object-fit: cover;" 
+                   src="/templates/malfit/assets/images26fitness/gymtr.jpg" 
+                   alt="Blog image" />
+
+                </div>
+                <div>
+                  <a href="/malfit/blogs-details">
+                    <h4 class="font-Oswald lg:mb-4 text-nt10">
+                      Your Guide to Gym Equipment: What Every Beginner Needs to
+                      Know
+                    </h4>
+                  </a>
+                  <div class="flex items-center gap-1">
+                    <span class="d-center"
+                      ><i class="ph ph-clock fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">December 17, 2025</span>
+                    <span class="d-center"
+                      ><i class="ph ph-chats-circle fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">0</span>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex items-start gap-4 md:gap-6 mb-8 md:mb-10 lg:mb-12"
+                data-aos="fade-left"
+                data-aos-duration="1400">
+                <div class="sm:shrink-0">
+                  <img 
+                   class="img-fluidrounded" 
+                   style="height: 130px; object-fit: cover;" 
+                   src="/templates/malfit/assets/images26fitness/rest1.jpg" 
+                   alt="Blog image" />
+                </div>
+                <div>
+                  <a href="/malfit/blogs-details">
+                    <h4 class="font-Oswald lg:mb-4 text-nt10">
+                      The Importance of Rest Days: How to Recover Like a Pro"
+                    </h4>
+                  </a>
+                  <div class="flex items-center gap-1">
+                    <span class="d-center"
+                      ><i class="ph ph-clock fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">December 19, 2025</span>
+                    <span class="d-center"
+                      ><i class="ph ph-chats-circle fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">0</span>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex items-start gap-4 md:gap-6"
+                data-aos="fade-left"
+                data-aos-duration="1500">
+                <div class="sm:shrink-0">
+                  <img 
+                   class="img-fluidrounded" 
+                   style="height: 130px; object-fit: cover;" 
+                   src="/templates/malfit/assets/images26fitness/tr1.jpg" 
+                   alt="Blog image" />
+                </div>
+                <div>
+                  <a href="/malfit/blogs-details">
+                    <h4 class="font-Oswald lg:mb-4 text-nt10">
+                      From Stress to Strength: Mental Health Benefits of
+                      Exercise
+                    </h4>
+                  </a>
+                  <div class="flex items-center gap-1">
+                    <span class="d-center"
+                      ><i class="ph ph-clock fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">December 27, 2025</span>
+                    <span class="d-center"
+                      ><i class="ph ph-chats-circle fs-five text-primary"></i
+                    ></span>
+                    <span class="text-nt20">0</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Blogs section Ends ============> -->
+
+    <!-- <========= Trainers Section Starts ============> -->
+    <section id="Trainer" class="py-12 md:py-16 lg:py-20 bg-[#101010]">
+      <div class="container">
+        <div class="text-center mb-10 lg:mb-[60px]">
+          <h1 class="font-Oswald uppercase text-primary mb-4 zoomin">
+            Meet Our Expert <br class="hidden sm:block" />
+            Trainers
+          </h1>
+          <p class="text-nt10 lg:text-lg zoomin">
+            Achieve your fitness goals with guidance
+            <br class="hidden sm:block" />
+            from the best in the business
+          </p>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="overflow-hidden rounded"
+              data-aos="fade-up"
+              data-aos-duration="1000">
+              <a href="/malfit/trainers-details" class="image-wrapper shine">
+                <img
+                  class="w-full"
+                  style="height: 360px; width: 100%; object-fit: cover;"
+                  src="/templates/malfit/assets/images26fitness/trner.jpeg"
+                  alt="Trainer" />
+              </a>
+              <div class="bg-nt10 pt-3 pb-5 px-3 text-center">
+                <a
+                  href="/malfit/trainers-details"
+                  class="text-nt30 fs-four font-medium mb-1"
+                  >Rakib Hasan</a
+                >
+                <p class="text-nt40 mb-3">Yoga Training</p>
+                <div>
+                  <ul class="flex justify-center gap-2">
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-linkedin-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-instagram-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-dribbble-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-facebook-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="overflow-hidden rounded"
+              data-aos="fade-up"
+              data-aos-duration="1200">
+              <a href="/malfit/trainers-details" class="image-wrapper shine">
+                <img
+                  class="w-full"
+                  style="height: 360px; width: 100%; object-fit: cover; "
+                  src="/templates/malfit/assets/images26fitness/trner1.png"
+                  alt="Trainer" />
+              </a>
+              <div class="bg-nt10 pt-3 pb-5 px-3 text-center">
+                <a
+                  href="/malfit/trainers-details"
+                  class="text-nt30 fs-four font-medium mb-1"
+                  >Vijay Saini</a
+                >
+                <p class="text-nt40 mb-3">Personal Trainer</p>
+                <div>
+                  <ul class="flex justify-center gap-2">
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-linkedin-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-instagram-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-dribbble-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-facebook-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="overflow-hidden rounded"
+              data-aos="fade-up"
+              data-aos-duration="1400">
+              <a href="/malfit/trainers-details" class="image-wrapper shine">
+                <img
+                  class="w-full"
+                  style="height: 360px; width: 100%; object-fit: cover;"
+                  src="/templates/malfit/assets/images26fitness/trner2.png"
+                  alt="Trainer" />
+              </a>
+              <div class="bg-nt10 pt-3 pb-5 px-3 text-center">
+                <a
+                  href="/malfit/trainers-details"
+                  class="text-nt30 fs-four font-medium mb-1"
+                  >David Clark</a
+                >
+                <p class="text-nt40 mb-3">Personal Trainer</p>
+                <div>
+                  <ul class="flex justify-center gap-2">
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-linkedin-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-instagram-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-dribbble-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-facebook-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-6 lg:col-span-3">
+            <div
+              class="overflow-hidden rounded"
+              data-aos="fade-up"
+              data-aos-duration="1600">
+              <a href="/malfit/trainers-details" class="image-wrapper shine">
+                <img
+                  class="w-full"
+                  src="/templates/malfit/assets/images/trainer4.png"
+                  alt="Trainer" />
+              </a>
+              <div class="bg-nt10 pt-3 pb-5 px-3 text-center">
+                <a
+                  href="/malfit/trainers-details"
+                  class="text-nt30 fs-four font-medium mb-1"
+                  >Maya Williams</a
+                >
+                <p class="text-nt40 mb-3">Pilates Trainer</p>
+                <div>
+                  <ul class="flex justify-center gap-2">
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-linkedin-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-instagram-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-dribbble-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="javascript:void(0)"
+                        class="cursor-pointer p-2 rounded-full duration-500 bg-secondary1 hover:scale-105 hover:bg-primary d-center"
+                        ><i class="ph ph-facebook-logo fs-four text-nt30"></i
+                      ></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center col-span-12 sm:mt-6 zoomin">
+            <a
+              href="/malfit/trainers"
+              class="btnextra uppercase z-10 font-semibold btn-13 py-2 md:py-3 px-4 sm:px-6 lg:px-8 ml-4 !text-nt30 text-nowrap"
+              >More Trainers</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Trainers Section Ends ============> -->
+    
+
+    <!-- <========= Testimonial Section Starts ============> -->
+    <section id="more" class="py-12 md:py-16 lg:py-20">
+      <div class="container">
+        <div class="grid grid-cols-12 gap-6 md:items-center">
+          <div class="col-span-12 lg:col-span-6">
+            <div>
+              <h3 class="text-nt10 uppercase mb-3 lg:mb-4 zoomin">
+                What Our Members Say
+              </h3>
+              <p class="text-nt20 mb-10 lg:mb-[60px] zoomin">
+                Real stories, real results from our fitness community.
+              </p>
+              <div class="swiper testimonial_slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div
+                      class="py-6 md:py-9 px-4 sm:px-6 bg-secondary1 rounded-3xl flex max-sm:flex-wrap gap-4 sm:gap-6 relative border-l-4 border-primary">
+                      <div class="shrink-0">
+                        <img
+                          class="border border-primary rounded-full"
+                          src="/templates/malfit/assets/images/testinonial-two.png"
+                          alt="Image" />
+                      </div>
+                      <div>
+                        <span class="!font-medium text-nt30 lg:text-lg mb-1"
+                          >Nodi Doe</span
+                        >
+                        <span class="text-nt30 mb-4 lg:mb-6"
+                          >Fitness Enthusiast</span
+                        >
+                        <p class="mb-4 lg:mb-6">
+                          Joining this fitness community has been a
+                          life-altering decision. The dedicated trainers and
+                          motivating environment pushed me beyond my limits.
+                          I’ve not only transformed my body, but my mindset and
+                          confidence have completely changed. Every day, I grow
+                          stronger and more determined to reach new heights.
+                        </p>
+                        <div class="flex items-center gap-1">
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div
+                      class="py-6 md:py-9 px-4 sm:px-6 bg-secondary1 rounded-3xl flex max-sm:flex-wrap gap-4 sm:gap-6 relative border-l-4 border-primary">
+                      <div class="shrink-0">
+                        <img
+                          class="border border-primary rounded-full"
+                          src="/templates/malfit/assets/images/testimonial2.png"
+                          alt="Image" />
+                      </div>
+                      <div>
+                        <span class="!font-medium text-nt30 lg:text-lg mb-1"
+                          >John Doe</span
+                        >
+                        <span class="text-nt30 mb-4 lg:mb-6"
+                          >Fitness Enthusiast</span
+                        >
+                        <p class="mb-4 lg:mb-6">
+                          Joining this fitness community has been a
+                          life-altering decision. The dedicated trainers and
+                          motivating environment pushed me beyond my limits.
+                          I’ve not only transformed my body, but my mindset and
+                          confidence have completely changed. Every day, I grow
+                          stronger and more determined to reach new heights.
+                        </p>
+                        <div class="flex items-center gap-1">
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                          <span
+                            ><i
+                              class="ph-fill ph-star fs-four text-[#FFD700]"></i
+                          ></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial_slider_btn mt-9 lg:mt-16">
+                <div class="slider-btn flex justify-center gap-4">
+                  <button
+                    type="button"
+                    aria-label="Slide Prev"
+                    class="ara-prev">
+                    <i
+                      class="ph ph-caret-left p-2 sm:p-[12px] lg:p-[18px] rounded duration-500 font-medium border border-primary text-nt10 hover:text-nt30 hover:bg-secondary1"></i>
+                  </button>
+                  <button
+                    type="button"
+                    aria-label="Slide Next"
+                    class="ara-next">
+                    <i
+                      class="ph ph-caret-right p-2 sm:p-[12px] lg:p-[18px] rounded duration-500 font-medium border border-primary text-nt10 hover:text-nt30 hover:bg-secondary1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 lg:col-span-6 xl:col-span-5 xl:col-start-8">
+            <div class="max-lg:mt-10">
+              <div class="mb-4 md:mb-6">
+                <video 
+                 class="zoomin" 
+                 src="/templates/malfit/assets/images26fitness/transformation/trnsvideo.mp4" 
+                 autoplay 
+                 loop 
+                 muted 
+                 playsinline>
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Testimonial Section Ends ============> -->
+
+    <!-- <========= FAQ section Ends ============> -->
+    <section class="py-10 md:pb-[60px] lg:pb-20 bg-[#101010]">
+      <div class="container">
+        <div class="text text-center mb-10 lg:mb-[60px]">
+          <h1 class="display-2 text-nt10 mb-4 lg:mb-6 font-Oswald zoomin">
+            Frequently Asked Questions
+          </h1>
+          <p class="fs-four font-normal text-nt20 zoomin">
+            Your questions, answered to help you get started with ease.
+          </p>
+        </div>
+        <div class="grid grid-cols-12 gap-6">
+          <div class="col-span-12 sm:col-span-10 sm:col-start-2">
+            <div>
+              <div class="accordion-section">
+                <div
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  class="accordion-single accsingle mb-3 sm:mb-4">
+                  <h5
+                    class="header-area flex items-center justify-between gap-6 md:gap-10 px-3 sm:px-5 py-3 sm:py-4 bg-secondary1 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <button
+                      class="accordion-btn flex items-start relative w-100 text-start fs-five font-medium text-nt30"
+                      type="button">
+                      What should I wear to a yoga class?
+                    </button>
+                    <button class="arrowclickable">
+                      <i class="ph ph-plus-circle flex text-nt30 fs-three"></i>
+                      <i
+                        class="ph ph-minus-circle text-nt30 hidden fs-three"></i>
+                    </button>
+                  </h5>
+                  <div
+                    class="content-area hidden bg-secondary1 mt-2 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <div class="content-body px-3 sm:px-5 py-3 sm:py-4">
+                      <p class="font-medium opacity-70 text-nt60">
+                        Wear comfortable, breathable clothes that allow easy
+                        movement. Bare feet are ideal for yoga practice.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  class="accordion-single accsingle mb-3 sm:mb-4">
+                  <h5
+                    class="header-area flex items-center justify-between gap-6 md:gap-10 px-3 sm:px-5 py-3 sm:py-4 bg-secondary1 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <button
+                      class="accordion-btn flex items-start relative w-100 text-start fs-five font-medium text-nt30"
+                      type="button">
+                      Do I need to bring my own yoga mat?
+                    </button>
+                    <button class="arrowclickable">
+                      <i class="ph ph-plus-circle flex text-nt30 fs-three"></i>
+                      <i
+                        class="ph ph-minus-circle text-nt30 hidden fs-three"></i>
+                    </button>
+                  </h5>
+                  <div
+                    class="content-area hidden bg-secondary1 mt-2 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <div class="content-body px-3 sm:px-5 py-3 sm:py-4">
+                      <p class="font-medium opacity-70 text-nt60">
+                        You’re welcome to bring your own, but we also provide
+                        sanitized yoga mats for all classes.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  class="accordion-single accsingle mb-3 sm:mb-4">
+                  <h5
+                    class="header-area flex items-center justify-between gap-6 md:gap-10 px-3 sm:px-5 py-3 sm:py-4 bg-secondary1 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <button
+                      class="accordion-btn flex items-start relative w-100 text-start fs-five font-medium text-nt30"
+                      type="button">
+                      Can beginners join yoga classes?
+                    </button>
+                    <button class="arrowclickable">
+                      <i class="ph ph-plus-circle flex text-nt30 fs-three"></i>
+                      <i
+                        class="ph ph-minus-circle text-nt30 hidden fs-three"></i>
+                    </button>
+                  </h5>
+                  <div
+                    class="content-area hidden bg-secondary1 mt-2 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <div class="content-body px-3 sm:px-5 py-3 sm:py-4">
+                      <p class="font-medium opacity-70 text-nt60">
+                        Absolutely! We offer beginner-friendly classes to help
+                        you ease into yoga at your own pace.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  class="accordion-single accsingle mb-3 sm:mb-4">
+                  <h5
+                    class="header-area flex items-center justify-between gap-6 md:gap-10 px-3 sm:px-5 py-3 sm:py-4 bg-secondary1 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <button
+                      class="accordion-btn flex items-start relative w-100 text-start fs-five font-medium text-nt30"
+                      type="button">
+                      How do I book a class?
+                    </button>
+                    <button class="arrowclickable">
+                      <i class="ph ph-plus-circle flex text-nt30 fs-three"></i>
+                      <i
+                        class="ph ph-minus-circle text-nt30 hidden fs-three"></i>
+                    </button>
+                  </h5>
+                  <div
+                    class="content-area hidden bg-secondary1 mt-2 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <div class="content-body px-3 sm:px-5 py-3 sm:py-4">
+                      <p class="font-medium opacity-70 text-nt60">
+                        You can book a class online through our website or app.
+                        Walk-ins are also welcome!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-aos="fade-up"
+                  data-aos-duration="1000"
+                  class="accordion-single accsingle">
+                  <h5
+                    class="header-area flex items-center justify-between gap-6 md:gap-10 px-3 sm:px-5 py-3 sm:py-4 bg-secondary1 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <button
+                      class="accordion-btn flex items-start relative w-100 text-start fs-five font-medium text-nt30"
+                      type="button">
+                      What is the cancellation policy for classes?
+                    </button>
+                    <button class="arrowclickable">
+                      <i class="ph ph-plus-circle flex text-nt30 fs-three"></i>
+                      <i
+                        class="ph ph-minus-circle text-nt30 hidden fs-three"></i>
+                    </button>
+                  </h5>
+                  <div
+                    class="content-area hidden bg-secondary1 mt-2 rounded-xl border-[0.3px] border-nt50 border-opacity-50">
+                    <div class="content-body px-3 sm:px-5 py-3 sm:py-4">
+                      <p class="font-medium opacity-70 text-nt60">
+                        Classes can be canceled up to 12 hours in advance for a
+                        full refund or reschedule.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= FAQ section Ends ============> -->
+    <!-- <========= Brand section Starts ============> -->
+    <div class="py-6 sm:py-8 md:py-12 lg:py-20 sliderzindex">
+      <div class="swiper brand-carousel">
+        <div class="swiper-wrapper flex">
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand1.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand2.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand3.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand4.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand5.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand6.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand7.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand8.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand9.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand1.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand2.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand3.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand4.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand5.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand6.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand7.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand8.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand9.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand1.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand2.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand3.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand4.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand5.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand6.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand7.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand8.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand9.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand1.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand2.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand3.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand4.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand5.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand6.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand7.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand8.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide !w-fit">
+            <div class="items-wrapper">
+              <div class="flex items-center gap-3">
+                <img
+                  class="roundx-one"
+                  src="/templates/malfit/assets/images/brand9.png"
+                  alt="Icon" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- <========= Brand section Ends ============> -->
+    <!-- <========= Spicial section Starts ============> -->
+    <section>
+      <div class="container">
+        <div class="spicialsection relative pt-10">
+          <div class="spicialsection__thumb max-lg:hidden">
+            <img
+              src="/templates/malfit/assets/images/spicialsection-two.png"
+              alt="Spicialsection" />
+          </div>
+          <div class="spicialsection__content lg:absolute lg:top-1/4 lg:left-0">
+            <div class="grid grid-cols-12 gap-6">
+              <div class="col-span-10 md:col-span-5 col-start-2 md:col-start-2">
+                <div class="max-lg:py-10">
+                  <h1 class="text-nt10 font-Oswald display-4 mb-4 md:mb-5">
+                    Welcome to Your New Fitness Family
+                  </h1>
+                  <p class="text-nt20 mb-4 lg:mb-8">
+                    Whether you're just starting out or leveling up, we’ve got
+                    your back — every rep of the way.
+                  </p>
+                  <div class="flex">
+                    <a
+                      href="/malfit/about"
+                      class="btnextra z-10 font-medium btn-13 py-2 lg:py-3 px-4 sm:px-5 !text-nt30 max-lg:ml-4 lg:mr-4"
+                      >Contact Us</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="absolute top-0 -right-8 z-10 max-lg:hidden"
+            data-aos="fade-left"
+            data-aos-offset="500"
+            data-aos-duration="500">
+            <img src="/templates/malfit/assets/images/spicialsection-three.png" alt="Image" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <========= Spicial section Ends ============> -->
+    <!-- <========= Footer Section Starts ============> -->
+    <footer class="pt-12 md:pt-16 lg:pt-20">
+      <div class="container">
+        <div
+          class="grid grid-cols-12 gap-10 pb-10 lg:pb-[60px] border-b border-nt20 border-opacity-50">
+          <div class="col-span-8 sm:col-span-10 lg:col-span-4">
+            <div data-aos="fade-left" data-aos-duration="1200">
+              <h2 class="text-primary font-Oswald mb-4 lg:mb-6">MALFIT</h2>
+              <p class="text-nt20 font-medium fs-five">
+                "Malfit Gym is where focus, strength, and transformation come
+                together to build your best self."
+              </p>
+              <div></div>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-4 lg:col-span-2">
+            <div data-aos="fade-left" data-aos-duration="1300">
+              <span
+                class="fs-five font-semibold text-nt10 uppercase mb-4 md:mb-6"
+                >Quick Links</span
+              >
+              <ul>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Home</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="#abtsection"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >About Us</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/ourclass"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Classes</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/services"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Membership Plans</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/blogs"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Blog</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/contact"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-4 lg:col-span-3">
+            <div data-aos="fade-left" data-aos-duration="1400">
+              <span
+                class="fs-five font-semibold text-nt10 uppercase mb-4 md:mb-6"
+                >Explore Our Programs</span
+              >
+              <ul>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/home-two"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >GYM</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/trainers"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Strength</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/ourclass"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >HIIT Class</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer mb-2">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href=#service"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Crossfit</a
+                  >
+                </li>
+                <li class="flex items-center gap-1 group cursor-pointer">
+                  <span
+                    class="d-center opacity-0 group-hover:opacity-100 duration-300"
+                    ><i class="ph ph-arrow-right block text-nt10 fs-five"></i
+                  ></span>
+                  <a
+                    href="/malfit/trainers"
+                    class="text-nt10 block -ml-5 group-hover:ml-0 duration-300 font-medium"
+                    >Nutrition Coaching</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-span-12 sm:col-span-4 lg:col-span-3">
+            <div data-aos="fade-left" data-aos-duration="1500">
+              <span
+                class="fs-five font-semibold text-nt10 uppercase mb-4 md:mb-6"
+                >CONTACT INFO</span
+              >
+              <div class="flex items-center gap-2 md:gap-3 mb-3 md:mb-5">
+                <span
+                  ><i
+                    class="ph ph-map-pin-line max-md:text-3xl fs-two text-primary"></i
+                ></span>
+                <div>
+                  <span class="text-nt20">Address:</span>
+                  <span class="text-nt10"
+                    >123 Fitness Street, Tokyo, Japan</span
+                  >
+                </div>
+              </div>
+              <div class="flex items-center gap-2 md:gap-3 mb-3 md:mb-5">
+                <span
+                  ><i
+                    class="ph ph-phone-call max-md:text-3xl fs-two text-primary"></i
+                ></span>
+                <div>
+                  <span class="text-nt20">Phone:</span>
+                  <a href="tel:+811234567890" class="text-nt10"
+                    >+81 123-456-7890</a
+                  >
+                </div>
+              </div>
+              <div class="flex items-center gap-2 md:gap-3 mb-3 md:mb-5">
+                <span
+                  ><i
+                    class="ph ph-envelope max-md:text-3xl fs-two text-primary"></i
+                ></span>
+                <div>
+                  <span class="text-nt20">Email:</span>
+                  <a href="mailto:fitmal.com" class="text-nt10"
+                    >support@fitmal.com</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-12 justify-between items-center gap-6 md:gap-8 lg:gap-10 pt-8 lg:pt-10 pb-10 lg:pb-[60px] border-b border-nt20 border-opacity-50">
+          <div class="col-span-9 md:col-span-6 lg:col-span-4">
+            <div>
+              <h3 class="text-primary font-Oswald mb-3 md:mb-4">
+                Newsletter Signup:
+              </h3>
+              <p class="text-nt20">
+                Subscribe to our newsletter for exclusive updates and fitness
+                tips
+              </p>
+            </div>
+          </div>
+          <div
+            class="col-span-12 sm:col-span-8 md:col-span-6 lg:col-span-5 xl:col-span-4 xl:col-start-6">
+            <div>
+              <form>
+                <div class="flex items-center rounded-full bg-secondary1">
+                  <input
+                    type="email"
+                    placeholder="Enter your email"
+                    class="w-full py-2 md:py-3 px-4 sm:px-6 border-none text-nt40 placeholder:text-nt30" />
+                  <button
+                    type="submit"
+                    class="bg-primary uppercase z-10 text-base font-medium py-2 md:py-3 lg:py-3.5 px-4 sm:px-6 !text-nt30 rounded-full">
+                    Subscribe
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-6 lg:col-span-3">
+            <div class="lg:flex lg:flex-col lg:items-end">
+              <h3 class="text-primary font-Oswald mb-4 md:mb-6">
+                Stay Connected
+              </h3>
+              <ul class="flex items-center gap-4">
+                <li class="group duration-300">
+                  <a
+                    href="javascript:void(0)"
+                    class="border border-primary p-2 rounded-full d-center hover:bg-primary duration-300">
+                    <i
+                      class="ph-light ph-instagram-logo fs-three font-normal text-primary group-hover:text-nt30 duration-300"></i>
+                  </a>
+                </li>
+                <li class="group duration-300">
+                  <a
+                    href="javascript:void(0)"
+                    class="border border-primary p-2 rounded-full d-center hover:bg-primary duration-300">
+                    <i
+                      class="ph-light ph-facebook-logo fs-three font-normal text-primary group-hover:text-nt30 duration-300"></i>
+                  </a>
+                </li>
+                <li class="group duration-300">
+                  <a
+                    href="javascript:void(0)"
+                    class="border border-primary p-2 rounded-full d-center hover:bg-primary duration-300">
+                    <i
+                      class="ph-light ph-linkedin-logo fs-three font-normal text-primary group-hover:text-nt30 duration-300"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="p-4 lg:p-6 text-center">
+          <span class="text-nt20">©2025 MalFit. All rights reserved</span>
+        </div>
+      </div>
+    </footer>
+    <!-- <========= Footer Section Ends ============> -->
+
+    <script src="/templates/malfit/assets/js/index.js"></script>
+    <script src="/templates/malfit/assets/js/plguins.js"></script>
+    <script src="/templates/malfit/assets/js/plguins-custom.js"></script>
+
+    <script src="/templates/malfit/assets/js/main.js"></script>
+    <script defer src="/templates/malfit/assets/js/index.js"></script></body>
+</html>
+

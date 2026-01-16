@@ -1,0 +1,558 @@
+{# Auto-generated from C:\GymFitness\Gym\index.html
+   Template name: gym_fitness
+   Page: index
+   Assets are served from /templates/gym_fitness/...
+
+   Suggested Express routes:
+     - GET /gym_fitness
+       Renders: views/templates/gym_fitness/index.njk
+
+   In server.js you might use e.g.:
+
+     app.get('/:templateName', (req, res) => {
+       const templateName = req.params.templateName.toLowerCase();
+       const tplRel = 'templates/' + templateName + '/index.njk';
+       const data = loadTemplateData(templateName);
+       res.render(tplRel, { data, templateName });
+     });
+
+     app.get('/:templateName/:pageName', (req, res) => {
+       const templateName = req.params.templateName.toLowerCase();
+       const pageName = req.params.pageName.toLowerCase(); // e.g. "services"
+       const tplRel = 'templates/' + templateName + '/' + pageName + '.njk';
+       const data = loadTemplateData(templateName);
+       res.render(tplRel, { data, templateName });
+     });
+
+   You can now use Nunjucks variables like {{ data.hero.title }} inside this template.
+#}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="author" content="Awaiken Theme">
+	<!-- Page Title -->
+	<title>Gym & Fitness HTML5 One Page Template</title>
+	<!-- Google Fonts css-->
+	<link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600,700" rel="stylesheet">
+	<!-- Bootstrap css -->
+	<link href="/templates/gym_fitness/css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- Font Awesome icon css-->
+	<link href="/templates/gym_fitness/css/font-awesome.min.css" rel="stylesheet" media="screen">
+	<!-- Carousel css -->
+	<link rel="stylesheet" href="/templates/gym_fitness/css/owl.carousel.css">
+	<!-- Slick nav css -->
+	<link rel="stylesheet" href="/templates/gym_fitness/css/slicknav.css">
+	<!-- Main custom css -->
+	<link href="/templates/gym_fitness/css/custom.css" rel="stylesheet" media="screen" >
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
+<body data-spy="scroll" data-target="#navigation" data-offset="75">
+	<!-- Preloader starts -->
+	<div class="preloader">
+		<span class="loader"><span class="loader-inner"></span></span>
+    </div>
+	<!-- Preloader Ends -->
+	
+	<!-- Header Section Starts-->
+	<header>
+		<nav id="main-nav" class="navbar navbar-default navbar-fixed-top">
+			<div class="container">
+				<div class="navbar-header">
+					<!-- Logo starts -->
+					<a class="navbar-brand" href="#">
+						<img src="/templates/gym_fitness/images/logo.png" alt="Gym Fitness" />
+					</a>
+					<!-- Logo Ends -->
+					
+					<!-- Responsive Menu button starts -->
+					<div class="navbar-toggle">
+					</div>
+					<!-- Responsive Menu button Ends -->
+				</div>
+				
+				<div id="responsive-menu"></div>
+				
+				<!-- Navigation starts -->
+				<div class="navbar-collapse collapse" id="navigation">
+					<ul class="nav navbar-nav navbar-right main-navigation" id="main-menu">
+						<li class="active"><a href="#home">Home</a></li>
+						<li><a href="#aboutus">About us</a></li>
+						<li><a href="#ourstaff">Our Staff</a></li>
+						<li><a href="#courses">Courses</a></li>
+						<li><a href="#testimonial">Testimonials</a></li>
+						<li><a href="#price">Price</a></li>
+						<li><a href="#contact">Contact us</a></li>
+					</ul>
+				</div>
+				<!-- Navigation Ends -->
+			</div>
+		</nav>
+	</header>
+	<!-- Header Section Ends-->
+	
+	<!-- Banner Section Starts -->
+	<section class="banner" id="home">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="banner-desc">
+						<h2>Never Give Up</h2>
+						<p>The Best Fitness for you</p>
+						<a href="#" class="btn-custom">Join Now</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Banner Section Ends -->
+	
+	<!-- About us section starts -->
+	<section class="aboutus-section" id="aboutus">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6">
+					<div class="about-content">
+						<h2>15 year of experience in fitness</h2>
+					
+						<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+					
+						<p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.</p>
+					
+						<p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.</p>
+						
+						<a href="#" class="btn-custom">Join Today</a>
+					</div>
+				</div>
+				
+				<div class="col-md-6">
+					<div class="about-image">
+						<img src="/templates/gym_fitness/images/trainer-about.png" alt="" />
+						<h3><span>James & Jasica</span></h3>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- About us section ends -->
+	
+	<!-- Our Trainers section starts -->
+	<section class="our-trainers" id="ourstaff">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="main-title">
+						<h2>Our Qualified Trainers</h2>
+					</div>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-3 col-sm-6">
+					<div class="trainer-box">
+						<div class="trainer-img">
+							<img src="/templates/gym_fitness/images/trainer-1.jpg" alt="" />
+							<div class="trainer-overlay">
+								<div class="trainer-social">
+									<a href="#"><i class="fa fa-facebook"></i></a>
+									<a href="#"><i class="fa fa-twitter"></i></a>
+									<a href="#"><i class="fa fa-linkedin"></i></a>
+									<a href="#"><i class="fa fa-google-plus"></i></a>
+									<a href="#"><i class="fa fa-pinterest-p"></i></a>
+								</div>
+							</div>
+						</div>
+						
+						<div class="trainer-info">
+							<h2>Rachel Adams</h2>
+							<p>Bodybuilding Instructor</p>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-3 col-sm-6">
+					<div class="trainer-box">
+						<div class="trainer-img">
+							<img src="/templates/gym_fitness/images/trainer-2.jpg" alt="" />
+							<div class="trainer-overlay">
+								<div class="trainer-social">
+									<a href="#"><i class="fa fa-facebook"></i></a>
+									<a href="#"><i class="fa fa-twitter"></i></a>
+									<a href="#"><i class="fa fa-linkedin"></i></a>
+									<a href="#"><i class="fa fa-google-plus"></i></a>
+									<a href="#"><i class="fa fa-pinterest-p"></i></a>
+								</div>
+							</div>
+						</div>
+						
+						<div class="trainer-info">
+							<h2>Sweta Selvis</h2>
+							<p>Yoga instructor</p>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-3 col-sm-6">
+					<div class="trainer-box">
+						<div class="trainer-img">
+							<img src="/templates/gym_fitness/images/trainer-3.jpg" alt="" />
+							<div class="trainer-overlay">
+								<div class="trainer-social">
+									<a href="#"><i class="fa fa-facebook"></i></a>
+									<a href="#"><i class="fa fa-twitter"></i></a>
+									<a href="#"><i class="fa fa-linkedin"></i></a>
+									<a href="#"><i class="fa fa-google-plus"></i></a>
+									<a href="#"><i class="fa fa-pinterest-p"></i></a>
+								</div>
+							</div>
+						</div>
+						
+						<div class="trainer-info">
+							<h2>Senia Anjalina</h2>
+							<p>Diet Planner</p>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-3 col-sm-6">
+					<div class="trainer-box">
+						<div class="trainer-img">
+							<img src="/templates/gym_fitness/images/trainer-4.jpg" alt="" />
+							<div class="trainer-overlay">
+								<div class="trainer-social">
+									<a href="#"><i class="fa fa-facebook"></i></a>
+									<a href="#"><i class="fa fa-twitter"></i></a>
+									<a href="#"><i class="fa fa-linkedin"></i></a>
+									<a href="#"><i class="fa fa-google-plus"></i></a>
+									<a href="#"><i class="fa fa-pinterest-p"></i></a>
+								</div>
+							</div>
+						</div>
+						
+						<div class="trainer-info">
+							<h2>Jassica Valentine</h2>
+							<p>Helth Instructor</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Our Trainers section ends -->
+	
+	<!-- Fitness Classic section starts -->
+	<section class="fitness-classic" id="courses">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="main-title">
+						<h2>Classes Available at GYM Fitness</h2>
+					</div>
+				</div>
+			</div>
+		
+			<div class="row">
+				<div class="col-md-4 col-sm-6">
+					<div class="classic-box">
+						<div class="classic-inner">
+							<h2>Cardio Classes</h2>
+							<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Let’s do it for Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+							<h5>08:00AM - 10:00AM</h5>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6">
+					<div class="classic-box">
+						<div class="classic-inner">
+							<h2>Fitness Classes</h2>
+							<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Let’s do it for Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+							<h5>08:00AM - 10:00AM</h5>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6">
+					<div class="classic-box">
+						<div class="classic-inner">
+							<h2>Weight loss Classes</h2>
+							<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Let’s do it for Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+							<h5>08:00AM - 10:00AM</h5>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6">
+					<div class="classic-box">
+						<div class="classic-inner">
+							<h2>Body building classes</h2>
+							<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Let’s do it for Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+							<h5>08:00AM - 10:00AM</h5>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6">
+					<div class="classic-box">
+						<div class="classic-inner">
+							<h2>Cardio Classes</h2>
+							<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Let’s do it for Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+							<h5>08:00AM - 10:00AM</h5>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6">
+					<div class="classic-box">
+						<div class="classic-inner">
+							<h2>Fitness Classes</h2>
+							<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Let’s do it for Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+							<h5>08:00AM - 10:00AM</h5>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Fitness Classic section ends -->
+
+	<!-- Client says section starts -->
+	<section class="testimonial-section" id="testimonial">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="main-title">
+						<h2>See what our client say about us</h2>
+					</div>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-12">
+					<!-- Header slider starts -->
+					<div class="owl-carousel owl-theme testimonial-slider" id="testimonial-slider">
+						<div class="item">
+							<div class="testimonial-box">
+								<h3>Excellent Gym Facilities</h3>
+								<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting</p>
+								<h4>- Steve Smith</h4>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="testimonial-box">
+								<h3>Excellent Gym Facilities</h3>
+								<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting</p>
+								<h4>- Steve Smith</h4>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="testimonial-box">
+								<h3>Excellent Gym Facilities</h3>
+								<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting</p>
+								<h4>- Steve Smith</h4>
+							</div>
+						</div>				
+					</div>
+					<!-- Header slider ends -->
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Client says section ends -->
+	
+	<!-- Pricing section starts -->
+	<section class="pricing" id="price">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="main-title">
+						<h2>Affordable Pricing plans for Everyone</h2>
+					</div>
+				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-4">
+					<div class="price-box">
+						<div class="price-header">
+							<h2>Silver</h2>
+							<p>Starting From <span>$25 / Per Day</span></p>
+						</div>
+						
+						<div class="price-body">
+							<ul>
+								<li>Cardio</li>
+								<li>Swimming Pool</li>
+								<li>Massage</li>
+								<li>Yoga</li>
+								<li>Aerobics</li>
+								<li>Solar</li>
+							</ul>
+						</div>
+						
+						<div class="price-footer">
+							<a href="#" class="btn-buynow" >Buy Now</a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4">
+					<div class="price-box recommended">
+						<div class="price-header">
+							<h2>Silver</h2>
+							<p>Starting From <span>$25 / Per Day</span></p>
+						</div>
+						
+						<div class="price-body">
+							<ul>
+								<li>Cardio</li>
+								<li>Swimming Pool</li>
+								<li>Massage</li>
+								<li>Yoga</li>
+								<li>Aerobics</li>
+								<li>Solar</li>
+							</ul>
+						</div>
+						
+						<div class="price-footer">
+							<a href="#" class="btn-buynow" >Buy Now</a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4">
+					<div class="price-box">
+						<div class="price-header">
+							<h2>Silver</h2>
+							<p>Starting From <span>$25 / Per Day</span></p>
+						</div>
+						
+						<div class="price-body">
+							<ul>
+								<li>Cardio</li>
+								<li>Swimming Pool</li>
+								<li>Massage</li>
+								<li>Yoga</li>
+								<li>Aerobics</li>
+								<li>Solar</li>
+							</ul>
+						</div>
+						
+						<div class="price-footer">
+							<a href="#" class="btn-buynow" >Buy Now</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Pricing section ends -->
+	
+	<!-- Contact us section starts -->
+	<section class="contactus" id="contact">
+		<div class="google-map">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3691.8291165758446!2d70.75448591545221!3d22.28446208533187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1502117673530" style="border:0" allowfullscreen></iframe>
+		</div>
+		
+		<div class="container">
+			<div class="row contactus-box">
+				<div class="col-md-8">
+					<div class="contact-info">
+						<h2>Get One Week Free Training Sessions!</h2>
+						<div class="row">
+							<div class="col-md-4 col-sm-4">
+								<h3>GYM Fitness</h3>
+								<p>70 Bowman St. South Windsor, CT 06074</p>
+							</div>
+							
+							<div class="col-md-4 col-sm-4">
+								<h3>E-Mail</h3>
+								<p>info@yourdomain.com</p>
+							</div>
+							
+							<div class="col-md-4 col-sm-4">
+								<h3>Contact</h3>
+								<p>(0123) 123-1234-1234</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4">
+					<div class="contact-form">
+						<h2>Get Started Now</h2>
+						
+						<form>
+							<div class="form-group">
+								<input type="text" placeholder="Your Name" class="form-control" />
+							</div>
+							
+							<div class="form-group">
+								<input type="email" placeholder="Your Email Address" class="form-control" />
+							</div>
+							
+							<div class="form-group">
+								<textarea placeholder="Message" rows="4" class="form-control"></textarea>
+							</div>
+							
+							<div class="form-group">
+								<input type="submit" value="Submit" class="btn-contact" />
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Contact us section ends -->
+	
+	<!-- Footer section starts -->
+	<footer>
+		<div class="container">
+			<div class="row">
+				<div class="col-md-8">
+					<div class="footer-siteinfo">
+						<p>Copyright &copy; Untitled. All rights reserved. Design By <a href="https://awaikenthemes.com/" target="_blank">Awaiken Theme</a> Images <a href="https://unsplash.com/" target="_blank">Unsplash</a>, <a href="https://pixabay.com/" target="_blank">Pixabay</a>, <a href="http://www.freepik.com" target="_blank">Freepik</a>.</p>
+					</div>
+				</div>
+				
+				<div class="col-md-4">
+					<div class="footer-social">
+						<a href="#"><i class="fa fa-facebook"></i></a>
+						<a href="#"><i class="fa fa-linkedin"></i></a>
+						<a href="#"><i class="fa fa-twitter"></i></a>
+						<a href="#"><i class="fa fa-pinterest-p"></i></a>
+						<a href="#"><i class="fa fa-instagram"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<!-- Footer section Ends -->
+	
+    <!-- Jquery Library File -->
+	<script src="/templates/gym_fitness/js/jquery-1.12.4.min.js"></script>
+	<!-- SmoothScroll -->
+	<script src="/templates/gym_fitness/js/SmoothScroll.js"></script>
+    <!-- Bootstrap js file -->
+	<script src="/templates/gym_fitness/js/bootstrap.min.js"></script>
+	<!-- Slick Nav js file -->
+	<script src="/templates/gym_fitness/js/jquery.slicknav.js"></script>
+	<!-- Owl Carousel js file -->
+	<script src="/templates/gym_fitness/js/owl.carousel.js"></script>
+    <!-- Main Custom js file -->
+    <script src="/templates/gym_fitness/js/function.js"></script>
+</body>
+</html>

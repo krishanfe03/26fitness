@@ -1,0 +1,206 @@
+{% extends "admin/layouts/base.njk" %}
+
+{% block content %}
+<style>
+  .editor-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .editor-container {
+    max-width: 100%;
+  }
+
+  .editor-title {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .section-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+  }
+
+  .section-card legend {
+    font-weight: 600;
+    padding: 0 8px;
+  }
+
+  .form-group {
+    margin-bottom: 14px;
+  }
+
+  .form-group label {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+  }
+
+  .image-preview {
+    margin-top: 6px;
+    max-height: 80px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+  }
+
+  .save-bar {
+    position: sticky;
+    bottom: 0;
+    background: #f9fafb;
+    padding: 14px;
+    text-align: right;
+    border-top: 1px solid #ddd;
+  }
+
+  .btn-save {
+    background: #2563eb;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+  }
+
+  .toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #16a34a;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 8px;
+    z-index: 9999;
+    animation: fadeout 4s forwards;
+  }
+
+  @keyframes fadeout {
+    0%,70% { opacity:1 }
+    100% { opacity:0 }
+  }
+</style>
+
+{% if saved %}
+<div class="toast">✅ Template JSON saved successfully</div>
+{% endif %}
+
+<div class="editor-wrapper">
+
+  <!-- LEFT: EDITOR -->
+  <div class="editor-container">
+    <div class="editor-title">
+      ✏️ Edit Template: <strong>{{ templateName }}</strong>
+    </div>
+
+    <form method="post">
+      {% for section, values in data %}
+        <fieldset class="section-card">
+          <legend>{{ section | capitalize }}</legend>
+
+          {% for k, v in values %}
+
+            {# LINK OBJECT #}
+            {% if v is mapping and v.text is defined and v.href is defined %}
+              <div class="form-group">
+                <label>{{ k }} – Text</label>
+                <input type="text" name="{{ section }}[{{ k }}][text]" value="{{ v.text }}">
+              </div>
+              <div class="form-group">
+                <label>{{ k }} – URL</label>
+                <input type="text" name="{{ section }}[{{ k }}][href]" value="{{ v.href }}">
+              </div>
+
+            {# IMAGE FIELD #}
+            {% elseif v is string and ("/templates/" in v or ".jpg" in v or ".png" in v or ".webp" in v) %}
+              <div class="form-group">
+                <label>{{ k }} (Image)</label>
+                <input type="text" name="{{ section }}[{{ k }}]" value="{{ v }}">
+                <input type="file" class="image-upload" data-template="{{ templateName }}" data-target="{{ section }}[{{ k }}]">
+                <img src="{{ v }}" class="image-preview">
+              </div>
+
+            {# LONG TEXT #}
+            {% elseif v is string and v | length > 120 %}
+              <div class="form-group">
+                <label>{{ k }}</label>
+                <textarea name="{{ section }}[{{ k }}]">{{ v }}</textarea>
+              </div>
+
+            {# SIMPLE VALUE #}
+            {% else %}
+              <div class="form-group">
+                <label>{{ k }}</label>
+                <input type="text" name="{{ section }}[{{ k }}]" value="{{ v }}">
+              </div>
+            {% endif %}
+
+          {% endfor %}
+        </fieldset>
+      {% endfor %}
+
+      <div class="save-bar">
+        <button type="submit" class="btn-save">💾 Save Changes</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- RIGHT: LIVE PREVIEW -->
+  <iframe
+    id="preview"
+    src="/{{ templateName }}"
+    style="width:100%;height:92vh;border:1px solid #ddd;border-radius:8px">
+  </iframe>
+
+</div>
+
+<!-- WYSIWYG -->
+<script src="https://cdn.tiny.cloud/1/no-api-key/tinymce/6/tinymce.min.js"></script>
+<script>
+tinymce.init({
+  selector: "textarea",
+  menubar: false,
+  plugins: "link image lists code",
+  toolbar: "undo redo | bold italic | bullist numlist | link | code",
+  height: 220
+});
+</script>
+
+<!-- IMAGE UPLOAD -->
+<script>
+document.querySelectorAll(".image-upload").forEach(input => {
+  input.addEventListener("change", async e => {
+    const file = e.target.files[0];
+    if (!file) return;
+
+    const template = e.target.dataset.template;
+    const target = e.target.dataset.target;
+
+    const fd = new FormData();
+    fd.append("image", file);
+
+    const res = await fetch(`/admin/${template}/upload`, {
+      method: "POST",
+      body: fd
+    });
+
+    const json = await res.json();
+    const urlInput = document.querySelector(`input[name="${target}"]`);
+    urlInput.value = json.url;
+    urlInput.nextElementSibling.src = json.url;
+    document.getElementById("preview").contentWindow.location.reload();
+  });
+});
+</script>
+{% endblock %}

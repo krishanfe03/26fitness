@@ -1,0 +1,16 @@
+{
+  "name": "multi-template-express",
+  "version": "1.0.0",
+  "description": "Multi-tenant Bootstrap template host (Express + Nunjucks + data.js per template)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "express-session": "^1.18.2",
+    "multer": "^2.0.2",
+    "nunjucks": "^3.2.4"
+  }
+}

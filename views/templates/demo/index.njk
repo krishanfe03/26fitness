@@ -1,0 +1,49 @@
+{# views/templates/demo/index.njk #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{ data.hero.title or "Demo Template" }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  {# Example of original CSS link, rewritten by importer #}
+  <link rel="stylesheet" href="/templates/demo/assets/css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>{{ data.hero.title or "Fallback Hero Title" }}</h1>
+      <p class="subtitle">{{ data.hero.subtitle or "Fallback hero subtitle" }}</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>{{ data.about.heading or "About (fallback)" }}</h2>
+      <p>{{ data.about.text or "Default about text" }}</p>
+    </section>
+
+    <section class="stats">
+      <div>
+        <span class="odometer" data-counter-value="{{ data.stats.users | default(0) }}">
+          {{ data.stats.users | default(0) }}
+        </span>
+        <p>Users</p>
+      </div>
+      <div>
+        <span>{{ data.stats.projects or 0 }}</span>
+        <p>Projects</p>
+      </div>
+      <div>
+        <span>{{ data.stats.uptime or "0%" }}</span>
+        <p>Uptime</p>
+      </div>
+    </section>
+  </main>
+
+  {# Example of original JS, unchanged #}
+  <script src="/templates/demo/assets/js/main.js"></script>
+
+  {# In a real imported template, you'll have all the original scripts here #}
+</body>
+</html>
